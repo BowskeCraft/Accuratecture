@@ -1,0 +1,46 @@
+{
+	"format_version": "26.3",
+	"credit": "Made with Blockbench",
+	"parent": "minecraft:block/template_orientable_trapdoor_bottom",
+	"ambientocclusion": false,
+	"textures": {
+		"top": "block/poplar_trapdoor_top",
+		"bottom": "block/poplar_trapdoor_bottom",
+		"particle": "block/poplar_trapdoor"
+	},
+	"elements": [
+		{
+			"from": [0, 0, 0],
+			"to": [16, 3, 16],
+			"faces": {
+				"north": {"uv": [0, 13, 16, 16], "texture": "#bottom", "cullface": "north"},
+				"east": {"uv": [0, 13, 16, 16], "texture": "#bottom", "cullface": "east"},
+				"south": {"uv": [0, 13, 16, 16], "texture": "#bottom", "cullface": "south"},
+				"west": {"uv": [0, 13, 16, 16], "texture": "#bottom", "cullface": "west"},
+				"up": {"uv": [0, 16, 16, 0], "texture": "#top"},
+				"down": {"uv": [0, 16, 16, 0], "texture": "#bottom", "cullface": "down"}
+			}
+		},
+		{
+			"from": [0, 2.9, 0],
+			"to": [16, 0.1, 16],
+			"shade_direction_override": "up",
+			"faces": {
+				"up": {"uv": [0, 16, 16, 0], "texture": "#bottom"},
+				"down": {"uv": [0, 0, 16, 16], "texture": "#bottom", "cullface": "down"}
+			}
+		},
+		{
+			"from": [6, 3, 6],
+			"to": [10, 0, 10],
+			"shade_direction_override": "up",
+			"rotation": {"angle": -45, "axis": "y", "origin": [8, 1.5, 8], "rescale": true},
+			"faces": {
+				"north": {"uv": [12, 9, 16, 12], "texture": "#top"},
+				"east": {"uv": [12, 9, 16, 12], "texture": "#top"},
+				"south": {"uv": [0, 9, 4, 12], "texture": "#top"},
+				"west": {"uv": [0, 9, 4, 12], "texture": "#top"}
+			}
+		}
+	]
+}
