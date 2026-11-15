@@ -29,10 +29,10 @@
 			}
 		},
 		{
-			"from": [3, 4.5, 5.5],
-			"to": [0, 9.5, 10.5],
+			"from": [3, 5.5, 5.5],
+			"to": [0, 10.5, 10.5],
 			"shade_direction_override": "north",
-			"rotation": {"angle": 45, "axis": "x", "origin": [1.5, 7, 8], "rescale": true},
+			"rotation": {"angle": 45, "axis": "x", "origin": [1.5, 8, 8], "rescale": true},
 			"faces": {
 				"north": {"uv": [0, 13, 5, 16], "rotation": 90, "texture": "#bottom"},
 				"south": {"uv": [11, 13, 16, 16], "rotation": 90, "texture": "#bottom"},
