@@ -5,10 +5,10 @@
 		"pack_format": 15,
 		"supported_formats": {
 			"min_inclusive": 12,
-			"max_inclusive": 97
+			"max_inclusive": 104
 		},
 		"min_format": 12,
-		"max_format": 97,
+		"max_format": 104,
 		"description": [
 			{
 				"text": "Accuratecture ",

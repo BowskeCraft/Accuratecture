@@ -1,0 +1,9 @@
+{
+    "parent":"minecraft:block/parents/cube_bricks",
+    "textures":{
+        "top":"minecraft:block/polished_calcite_bricks_top_0",
+        "d":"minecraft:block/polished_calcite_bricks_top_0",
+        "ns":"minecraft:block/polished_calcite_bricks_ns",
+        "ew":"minecraft:block/polished_calcite_bricks_ew"
+    }
+}

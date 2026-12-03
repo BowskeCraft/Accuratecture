@@ -1,0 +1,10 @@
+{
+    "variants":{
+        "":[
+            {"model":"minecraft:block/calcite/calcite_bricks_0"},
+            {"model":"minecraft:block/calcite/calcite_bricks_1"},
+            {"model":"minecraft:block/calcite/calcite_bricks_2"},
+            {"model":"minecraft:block/calcite/calcite_bricks_3"}
+        ]
+    }
+}
