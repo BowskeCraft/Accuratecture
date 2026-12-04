@@ -22,7 +22,7 @@
 				"north": {"uv": [9, 2, 16, 8], "texture": "#ns"},
 				"east": {"uv": [8, 2, 16, 8], "texture": "#ew"},
 				"west": {"uv": [0, 2, 8, 8], "texture": "#ew"},
-				"up": {"uv": [0, 0, 8, 8], "rotation": 270, "texture": "#top_wall"},
+				"up": {"uv": [16, 8, 8, 16], "rotation": 270, "texture": "#top_wall"},
 				"down": {"uv": [0, 0, 8, 8], "texture": "#top_wall"}
 			}
 		}

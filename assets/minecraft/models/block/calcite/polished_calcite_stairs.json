@@ -1,0 +1,7 @@
+{
+    "parent":"minecraft:block/parents/polished_stairs",
+    "textures":{
+        "cube":"minecraft:block/polished_calcite",
+        "slab":"minecraft:block/polished_calcite_slab"
+    }
+}
