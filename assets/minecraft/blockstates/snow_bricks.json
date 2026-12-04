@@ -1,0 +1,5 @@
+{
+    "variants":{
+        "":{"model":"minecraft:block/snow/snow_bricks"}
+    }
+}
