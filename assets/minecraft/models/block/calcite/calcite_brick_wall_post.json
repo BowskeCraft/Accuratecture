@@ -1,0 +1,8 @@
+{
+    "parent":"minecraft:block/stone/stone_brick_wall_post",
+    "textures":{
+		"top_2": "block/polished_calcite_bricks_ew",
+		"top_3": "block/polished_calcite_bricks_ns",
+		"top_wall": "block/polished_calcite_bricks_top_wall"
+    }
+}

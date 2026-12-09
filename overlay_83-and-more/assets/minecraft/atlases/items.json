@@ -1,0 +1,10 @@
+{
+    "sources":[
+        {
+            "type": "filter",
+            "pattern": {
+                "path": ".*_(n|s)$"
+            }
+        }
+    ]
+}

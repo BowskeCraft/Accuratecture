@@ -1,0 +1,8 @@
+{
+    "parent":"minecraft:block/parents/large_brick_wall_ns",
+    "textures":{
+        "ns":"minecraft:block/polished_calcite_bricks_ns",
+        "ew":"minecraft:block/polished_calcite_bricks_ew",
+        "top_wall":"minecraft:block/polished_calcite_bricks_top_wall"
+    }
+}

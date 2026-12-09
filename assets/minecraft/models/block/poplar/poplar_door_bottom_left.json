@@ -1,0 +1,42 @@
+{
+	"format_version": "26.3",
+	"credit": "Made with Blockbench",
+	"parent": "minecraft:block/door_bottom_left",
+	"textures": {
+		"particle": "block/poplar_door_bottom",
+		"bottom": "block/poplar_door_bottom",
+		"knob": "block/door_knobs"
+	},
+	"elements": [
+		{
+			"from": [0, 0, 0],
+			"to": [3, 16, 16],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, 0, 16]},
+			"faces": {
+				"north": {"uv": [3, 0, 0, 16], "texture": "#bottom", "cullface": "north"},
+				"east": {"uv": [16, 0, 0, 16], "texture": "#bottom"},
+				"south": {"uv": [0, 13, 16, 16], "rotation": 270, "texture": "#bottom", "cullface": "south"},
+				"west": {"uv": [0, 0, 16, 16], "texture": "#bottom", "cullface": "west"},
+				"down": {"uv": [16, 13, 0, 16], "rotation": 90, "texture": "#bottom", "cullface": "down"}
+			}
+		},
+		{
+			"from": [-0.25, 14, 13],
+			"to": [3.25, 18, 15],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, 2, 17]},
+			"faces": {
+				"east": {"uv": [11, 12, 9, 16], "texture": "#knob"},
+				"west": {"uv": [9, 12, 11, 16], "texture": "#knob", "cullface": "west"}
+			}
+		},
+		{
+			"from": [-0.5, 14, 13],
+			"to": [3.5, 18, 15],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, 2, 17]},
+			"faces": {
+				"east": {"uv": [11, 12, 9, 16], "texture": "#knob"},
+				"west": {"uv": [9, 12, 11, 16], "texture": "#knob", "cullface": "west"}
+			}
+		}
+	]
+}

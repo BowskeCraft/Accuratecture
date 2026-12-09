@@ -1,0 +1,9 @@
+{
+    "parent":"minecraft:block/parents/cube_bricks",
+    "textures":{
+        "top":"minecraft:block/snow_bricks_top",
+        "d":"minecraft:block/snow_bricks_bottom",
+        "ns":"minecraft:block/snow_bricks",
+        "ew":"minecraft:block/snow_bricks"
+    }
+}

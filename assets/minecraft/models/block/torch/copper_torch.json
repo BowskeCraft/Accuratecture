@@ -1,0 +1,6 @@
+{
+	"parent": "minecraft:block/parents/torch",
+	"textures":{
+		"torch":"block/copper_torch"
+	}
+}

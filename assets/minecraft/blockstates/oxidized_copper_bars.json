@@ -1,0 +1,44 @@
+{
+    "multipart": [
+      {
+        "apply": {
+          "model": "minecraft:block/copper/oxidized_copper_bars_post"
+        }
+      },
+      {
+        "apply": {
+          "model": "minecraft:block/copper/oxidized_copper_bars_side"
+        },
+        "when": {
+          "north": "true"
+        }
+      },
+      {
+        "apply": {
+          "model": "minecraft:block/copper/oxidized_copper_bars_side",
+          "y": 90
+        },
+        "when": {
+          "east": "true"
+        }
+      },
+      {
+        "apply": {
+          "model": "minecraft:block/copper/oxidized_copper_bars_side",
+          "y":180
+        },
+        "when": {
+          "south": "true"
+        }
+      },
+      {
+        "apply": {
+          "model": "minecraft:block/copper/oxidized_copper_bars_side",
+          "y": 270
+        },
+        "when": {
+          "west": "true"
+        }
+      }
+    ]
+  }
