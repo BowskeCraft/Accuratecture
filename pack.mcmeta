@@ -1,7 +1,7 @@
 {
 	"pack": {
 		"name": "Accuratecture",
-		"version": "release 3.2.1",
+		"version": "beta 3.3.0",
 		"pack_format": 15,
 		"supported_formats": {
 			"min_inclusive": 12,
@@ -16,7 +16,7 @@
 				"bold": true
 			},
 			{
-				"text": "3.2.0 ",
+				"text": "3.3.0 ",
 				"color": "dark_gray",
 				"italic": true
 			},
