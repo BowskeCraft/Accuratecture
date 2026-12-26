@@ -9,8 +9,9 @@
     "rpo.accuratecture.custom_models.tooltip":"ブロックの形状を変更する",
 
     "rpo.accuratecture.custom_models.enchanting_table":"エンチャントテーブル",
+    "rpo.accuratecture.custom_models.enchanting_table.tooltip":"エンチャントテーブルの形状を変更する。 （隣にハーフブロックを置くと表示が崩れます）",
     "rpo.accuratecture.custom_models.chains":"鎖",
-    "rpo.accuratecture.custom_models.chains.tooltip":"鎖の両端を0.5ブロック分延長する",
+    "rpo.accuratecture.custom_models.chains.tooltip":"鎖の両端を0.5ブロック分延長する。",
 
     
     "rpo.accuratecture.connected_textures.bricks":"レンガ",

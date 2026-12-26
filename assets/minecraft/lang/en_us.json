@@ -13,6 +13,7 @@
     "rpo.accuratecture.custom_models":"Custom Models",
     "rpo.accuratecture.custom_models.tooltip":"Change block shapes.",
 
+    "rpo.accuratecture.custom_models.enchanting_table.tooltip":"Change shape of enchanting table. (To place slabs adjascent cause incorrect Culling)",
     "rpo.accuratecture.custom_models.chains.tooltip":"Extend each end of chains one half of block.",
     
     "rpo.accuratecture.connected_textures.polished_calcite_bricks.off"  :"§cOff§r",
