@@ -1,0 +1,9 @@
+{
+    "condition":"connected_textures.tuff_bricks.herringbone",
+    "fallbacks":[
+        "assets/minecraft/respackopts_fallbacks/ctm/tuff_bricks/top_single_0.properties",
+        "assets/minecraft/respackopts_fallbacks/ctm/tuff_bricks/top_single_1.properties",
+        "assets/minecraft/respackopts_fallbacks/ctm/tuff_bricks/top_single_2.properties",
+        "assets/minecraft/respackopts_fallbacks/ctm/tuff_bricks/top_single_3.properties"
+    ]
+}

@@ -1,0 +1,4 @@
+{
+    "condition":"custom_models.enchanting_table",
+    "fallback":"assets/minecraft/models/block/enchanting_table.json"
+}

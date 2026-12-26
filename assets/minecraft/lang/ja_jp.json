@@ -1,4 +1,51 @@
 {
-    "block.minecraft.quartz_bricks": "クォーツレンガ/タイル",
-    "block.minecraft.nether_brick_fence": "ネザーレンガの格子"
+    "block.minecraft.nether_brick_fence": "ネザーレンガの格子",
+
+    "rpo.accuratecture.connected_textures":"テクスチャの接続 (CTM)",
+    "rpo.accuratecture.connected_textures.tooltip":"同じブロックが隣り合ったときに自然に繋げる (OptifineまたはContinuityが必要)",
+    "rpo.accuratecture.overlays":"オーバーレイ",
+    "rpo.accuratecture.overlays.tooltip":"近い色のブロックが隣り合ったときに自然に繋げる (OptifineまたはContinuityが必要)",
+    "rpo.accuratecture.custom_models":"カスタムモデル",
+    "rpo.accuratecture.custom_models.tooltip":"ブロックの形状を変更する",
+
+    "rpo.accuratecture.custom_models.enchanting_table":"エンチャントテーブル",
+    "rpo.accuratecture.custom_models.chains":"鎖",
+    "rpo.accuratecture.custom_models.chains.tooltip":"鎖の両端を0.5ブロック分延長する",
+
+    
+    "rpo.accuratecture.connected_textures.bricks":"レンガ",
+    "rpo.accuratecture.connected_textures.polished_calcite_bricks":"磨かれた方解石レンガ",
+    "rpo.accuratecture.connected_textures.stone_bricks":"石レンガ",
+    "rpo.accuratecture.connected_textures.mossy_stone_bricks":"苔むした石レンガ",
+    "rpo.accuratecture.connected_textures.tuff_bricks":"凝灰岩レンガ",
+    "rpo.accuratecture.connected_textures.deepslate_bricks":"深層石レンガ",
+    "rpo.accuratecture.connected_textures.polished_blackstone_bricks":"磨かれたブラックストーンレンガ",
+    "rpo.accuratecture.connected_textures.end_stone_bricks":"エンドストーンレンガ",
+    "rpo.accuratecture.connected_textures.sulfur_bricks":"硫黄レンガ",
+    "rpo.accuratecture.connected_textures.cinnabar_bricks":"辰砂レンガ",
+    "rpo.accuratecture.connected_textures.mud_bricks":"泥レンガ",
+    "rpo.accuratecture.connected_textures.packed_ice_bricks":"氷塊レンガ",
+    "rpo.accuratecture.connected_textures.snow_bricks":"雪レンガ",
+    "rpo.accuratecture.connected_textures.quartz_bricks":"クォーツレンガ",
+
+    
+    "rpo.accuratecture.overlays.bricks":"レンガ",
+    "rpo.accuratecture.overlays.polished_calcite_bricks":"磨かれた方解石レンガ",
+    "rpo.accuratecture.overlays.stone_bricks":"石レンガ",
+    "rpo.accuratecture.overlays.mossy_stone_bricks":"苔むした石レンガ",
+    "rpo.accuratecture.overlays.tuff_bricks":"凝灰岩レンガ",
+    "rpo.accuratecture.overlays.deepslate_bricks":"深層石レンガ",
+    "rpo.accuratecture.overlays.polished_blackstone_bricks":"磨かれたブラックストーンレンガ",
+    "rpo.accuratecture.overlays.end_stone_bricks":"エンドストーンレンガ",
+    "rpo.accuratecture.overlays.sulfur_bricks":"硫黄レンガ",
+    "rpo.accuratecture.overlays.cinnabar_bricks":"辰砂レンガ",
+    "rpo.accuratecture.overlays.mud_bricks":"泥レンガ",
+    "rpo.accuratecture.overlays.packed_ice_bricks":"氷塊レンガ",
+    "rpo.accuratecture.overlays.snow_bricks":"雪レンガ",
+    "rpo.accuratecture.overlays.quartz_bricks":"クォーツレンガ",
+
+    "accuratecture.option.herringbone":"ヘリンボーン",
+    "accuratecture.option.edge":"縁取り",
+    "accuratecture.option.on":"有効",
+    "accuratecture.option.off":"無効"
 }

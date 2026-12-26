@@ -1,0 +1,9 @@
+{
+    "condition":"connected_textures.deepslate_bricks.edge",
+    "fallbacks":[
+        "assets/minecraft/respackopts_fallbacks/ctm/deepslate_bricks/bottom_single_0.properties",
+        "assets/minecraft/respackopts_fallbacks/ctm/deepslate_bricks/bottom_single_1.properties",
+        "assets/minecraft/respackopts_fallbacks/ctm/deepslate_bricks/bottom_single_2.properties",
+        "assets/minecraft/respackopts_fallbacks/ctm/deepslate_bricks/bottom_single_3.properties"
+    ]
+}

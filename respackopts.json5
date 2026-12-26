@@ -1,0 +1,103 @@
+{
+    version:9,// version of respackopts
+    id:"accuratecture",
+    capabilities: [
+        "FileFilter", 
+        "DirFilter",
+        "DirFilterAdditive"
+    ],
+    conf:{
+        custom_models:{
+            enchanting_table : true,
+            chains           : true
+        },
+        connected_textures:{
+            quartz_bricks:[
+                "alternate",
+                "parallel"
+            ],
+            polished_calcite_bricks:[
+                "herringbone",
+                "edge",
+                "off"
+            ],
+            stone_bricks:[
+                "edge",
+                "single_texture_0",
+                "single_texture_1",
+                "single_texture_2",
+                "single_texture_3",
+                "off"
+            ],
+            mossy_stone_bricks:[
+                "edge",
+                "single_texture_0",
+                "single_texture_1",
+                "single_texture_2",
+                "single_texture_3",
+                "off"
+            ],
+            tuff_bricks:[
+                "herringbone",
+                "edge",
+                "single_texture_0",
+                "single_texture_1",
+                "single_texture_2",
+                "single_texture_3",
+                "off"
+            ],
+            deepslate_bricks:[
+                "edge",
+                "single_texture_0",
+                "single_texture_1",
+                "single_texture_2",
+                "single_texture_3",
+                "off"
+            ],
+            polished_blackstone_bricks:[
+                "edge",
+                "single_texture_0",
+                "single_texture_1",
+                "single_texture_2",
+                "single_texture_3",
+                "off"
+            ],
+            end_stone_bricks:[
+                "edge",
+                "single_texture_0",
+                "single_texture_1",
+                "single_texture_2",
+                "single_texture_3",
+                "off"
+            ],
+            sulfur_bricks:[
+                "edge",
+                "off"
+            ],
+            cinnabar_bricks:[
+                "edge",
+                "off"
+            ],
+            packed_ice_bricks:[
+                "herringbone",
+                "edge",
+                "off"
+            ]
+        },
+        overlays:{
+            bricks                      : true,
+            snow_bricks                 : true,
+            quartz_bricks               : true,
+            polished_calcite_bricks     : true,
+            stone_bricks                : true,
+            tuff_bricks                 : true,
+            deepslate_bricks            : true,
+            polished_blackstone_bricks  : true,
+            end_stone_bricks            : true,
+            sulfur_bricks               : true,
+            cinnabar_bricks             : true,
+            mud_bricks                  : true,
+            packed_ice_bricks           : true,
+        }
+    }
+}

@@ -1,4 +1,28 @@
 {
-    "block.minecraft.quartz_bricks": "Quartz Bricks/Tiles",
-    "block.minecraft.nether_brick_fence": "Nether Brick Lattice"
+    "block.minecraft.nether_brick_fence": "Nether Brick Lattice",
+
+    "accuratectrure.option.edge":"Edge",
+    "accuratectrure.option.herringbone":"Herringbone",
+    "accuratectrure.option.on":"On",
+    "accuratectrure.option.off":"Off",
+
+    "rpo.accuratecture.connected_textures":"Connected Textures (CTM)",
+    "rpo.accuratecture.connected_textures.tooltip":"Connect identical blocks naturally when they are adjascent to each other. (Optifine or Continuity required)",
+    "rpo.accuratecture.overlays":"Overlay",
+    "rpo.accuratecture.overlays.tooltip":"Connect blocks of similar colors naturally when they are adjascent to each other. (Optifine or Continuity required)",
+    "rpo.accuratecture.custom_models":"Custom Models",
+    "rpo.accuratecture.custom_models.tooltip":"Change block shapes.",
+
+    "rpo.accuratecture.custom_models.chains.tooltip":"Extend each end of chains one half of block.",
+    
+    "rpo.accuratecture.connected_textures.polished_calcite_bricks.off"  :"§cOff§r",
+    "rpo.accuratecture.connected_textures.stone_bricks.off"             :"§cOff§r",
+    "rpo.accuratecture.connected_textures.mossy_stone_bricks.off"       :"§cOff§r",
+    "rpo.accuratecture.connected_textures.tuff_bricks.off"              :"§cOff§r",
+    "rpo.accuratecture.connected_textures.deepslate_bricks.off"         :"§cOff§r",
+    "rpo.accuratecture.connected_textures.polished_blackstone_bricks.off":"§cOff§r",
+    "rpo.accuratecture.connected_textures.end_stone_bricks.off"         :"§cOff§r",
+    "rpo.accuratecture.connected_textures.sulfur_bricks.off"            :"§cOff§r",
+    "rpo.accuratecture.connected_textures.cinnabar_bricks.off"          :"§cOff§r",
+    "rpo.accuratecture.connected_textures.packed_ice_bricks.off"        :"§cOff§r"
 }
