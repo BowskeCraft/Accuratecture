@@ -2,9 +2,9 @@
     "block.minecraft.nether_brick_fence": "ネザーレンガの格子",
 
     "rpo.accuratecture.connected_textures":"テクスチャの接続 (CTM)",
-    "rpo.accuratecture.connected_textures.tooltip":"同じブロックが隣り合ったときに自然に繋げる (OptifineまたはContinuityが必要)",
+    "rpo.accuratecture.connected_textures.tooltip":"同じブロックが隣接したときに自然に繋げる (§lOptifine§rまたは§lContinuity§rが必要)",
     "rpo.accuratecture.overlays":"オーバーレイ",
-    "rpo.accuratecture.overlays.tooltip":"近い色のブロックが隣り合ったときに自然に繋げる (OptifineまたはContinuityが必要)",
+    "rpo.accuratecture.overlays.tooltip":"近い色のブロックが隣接したときに自然に繋げる (§lOptifine§rまたは§lContinuity§rが必要)",
     "rpo.accuratecture.custom_models":"カスタムモデル",
     "rpo.accuratecture.custom_models.tooltip":"ブロックの形状を変更する",
 
