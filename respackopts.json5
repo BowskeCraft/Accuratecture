@@ -90,6 +90,7 @@
             quartz_bricks               : true,
             polished_calcite_bricks     : true,
             stone_bricks                : true,
+            mossy_stone_bricks          : true,
             tuff_bricks                 : true,
             deepslate_bricks            : true,
             polished_blackstone_bricks  : true,
